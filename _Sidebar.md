@@ -5,3 +5,4 @@
 1. [audit projet8 final](http://projet8.hubymagalie.loamok.org/docs/audits/audit_projet8_final.pdf)
 1. [audit avant apres projet8](http://projet8.hubymagalie.loamok.org/docs/audits/avant_apres.pdf)
 1. [comparaison projet8 toDoListMe](http://projet8.hubymagalie.loamok.org/docs/audits/todo_todolistme.pdf)
+1. [présentation projet 8](https://github.com/epilogue/projet8/blob/master/pr%C3%A9sentation_projet8.pdf)
